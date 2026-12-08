@@ -26,3 +26,5 @@ __MACOSX/
 
 # Secrets
 .env
+
+models/expand_targetlist/Stripe/homepage_html.txt

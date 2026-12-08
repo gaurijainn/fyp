@@ -1,5 +1,28 @@
-*.zip
-*.pkl
-*.pth*
-venv/
+# Python
 __pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Model checkpoints (download separately in Colab)
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+
+# Dataset and generated data
+dataset/
+data/
+results/
+*.zip
+
+# OS metadata
+.DS_Store
+__MACOSX/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets
+.env
